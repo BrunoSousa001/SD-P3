@@ -1,0 +1,10 @@
+eventos*.txt
+**/eventos*.txt
+dados-*/
+**/dados-*/
+*.tmp
+**/*.tmp
+.idea/
+**/.idea/
+target/
+**/target/
