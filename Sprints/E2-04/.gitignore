@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+.env
+master.key
+registos.log
+catalogo.txt
+manifesto.ver
+desafios.txt
+replicas.txt
+eventos-*.txt
+selados/
+dados-*/
+experiencias/resultados/
